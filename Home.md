@@ -1,1 +1,1 @@
-Welcome to the MEL-Software wiki! Nothing is here yet.
+Welcome to the MEL-Wiki! You can troubleshoot your problems by navigating through these pages.
