@@ -1,1 +1,1 @@
-Welcome to the MEL-Wiki! You can troubleshoot your problems by navigating through these pages.
+Welcome to the MEL-Wiki! You can troubleshoot your problems by navigating through these sidebar on the right.
