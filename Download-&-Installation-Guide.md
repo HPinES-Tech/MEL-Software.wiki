@@ -29,7 +29,7 @@ This guide will walk you through installing and setting up MEL Software on your 
 1. Search **"Visual C++ Redistributable"** on [microsoft.com](https://microsoft.com)
 2. Download and install both **x64** and **x86** versions
 
-### Step 6 — Run MEL Software
+### Step 5 — Run MEL Software
 1. Double-click `MEL-Software.exe`
 2. On first launch it will ask for your **tools folder**
 3. Click **Browse** and select your `tools` folder
