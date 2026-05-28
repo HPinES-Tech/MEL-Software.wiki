@@ -90,9 +90,9 @@ sudo apt install flatpak -y
 sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 ```
 
-### Step 4 — Run MEL Software
+### Step 4 — Run the installer for MEL Software
 ```bash
-python3 MEL-Software.py
+bash '/home/youruser/somehwere/MEL-Software/'
 ```
 > MEL Software will automatically detect missing tools and offer to install ADB and scrcpy via flatpak on first launch.
 
