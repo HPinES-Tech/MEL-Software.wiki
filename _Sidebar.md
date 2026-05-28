@@ -1,4 +1,4 @@
-### 🚀 Documentation
+### Documentation
 
 * [[Home]]
 * [[Download & Installation Guide]]
