@@ -90,11 +90,20 @@ sudo apt install flatpak -y
 sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 ```
 
-### Step 4 — Run the installer for MEL Software
+### Step 4 - Install adb & scrcpy
+- For scrcpy, we can either download the GUI version of scrcpy with flatpak or the tradiational scrcpy from apt (outdated)
+```bash
+sudo flatpak install flathub in.srev.guiscrcpy
+```
+- And for adb, we just need to install it from [here!](https://developer.android.com/tools/releases/platform-tools)
+- There will be alternatives that will be supported in the future.
+
+### Step 5 — Run the installer for MEL Software
 ```bash
 bash '/home/youruser/somehwere/MEL-Software/'
 ```
 > MEL Software will automatically detect missing tools and offer to install ADB and scrcpy via flatpak on first launch.
+> You can look up MEL Software on your computer and it'll be there as a application now.
 
 > [!NOTE]
 > If you run into an issue not listed here, please [open an issue](https://github.com/HPinES-Tech/MEL-Software/issues) on GitHub.
