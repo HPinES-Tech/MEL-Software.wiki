@@ -25,16 +25,6 @@ This guide will walk you through installing and setting up MEL Software on your 
 2. Download the latest version of scrcpy.
 3. Extract and copy **all files** into the same `tools` folder
 
-Your folder should look like this:
-└── tools/
-├── adb.exe
-├── AdbWinApi.dll
-├── AdbWinUsbApi.dll
-├── scrcpy.exe
-├── scrcpy-server
-├── SDL2.dll
-└── (other scrcpy files)
-
 ### Step 4 — Install Visual C++ Redistributable
 1. Search **"Visual C++ Redistributable"** on [microsoft.com](https://microsoft.com)
 2. Download and install both **x64** and **x86** versions
