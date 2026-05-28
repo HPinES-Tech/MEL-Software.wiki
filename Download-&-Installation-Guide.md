@@ -40,20 +40,12 @@ Your folder should look like this:
 1. Search **"Visual C++ Redistributable"** on [microsoft.com](https://microsoft.com)
 2. Download and install both **x64** and **x86** versions
 
-### Step 5 — Set up your Android phone
-1. Go to **Settings → About Phone**
-2. Tap **Build Number** 7 times until it says *"You are now a developer"*
-3. Go to **Settings → Developer Options**
-4. Enable **USB Debugging**
-5. Plug your phone into your PC via USB
-6. Tap **Allow** on the popup on your phone
-
 ### Step 6 — Run MEL Software
 1. Double-click `MEL-Software.exe`
 2. On first launch it will ask for your **tools folder**
 3. Click **Browse** and select your `tools` folder
 4. Click **Set folder & Continue**
-5. Press **Refresh** — your phone should appear
+5. Press **Refresh** — your phone should appear when it's plugged in.
 6. Click **Launch**
 
 ---
@@ -75,13 +67,6 @@ Open **Terminal** and run:
 brew install android-platform-tools
 brew install scrcpy
 ```
-
-### Step 4 — Set up your Android phone
-1. Go to **Settings → About Phone**
-2. Tap **Build Number** 7 times
-3. Go to **Settings → Developer Options**
-4. Enable **USB Debugging**
-5. Plug in via USB and tap **Allow** on your phone
 
 ### Step 5 — Run MEL Software
 ```bash
