@@ -52,8 +52,7 @@ Your folder should look like this:
 ## macOS (Intel)
 
 ### Step 1 — Download MEL Software
-1. Go to the [latest release](https://github.com/HPinES-Tech/MEL-Software/releases/latest)
-2. Download `gui.zip` and extract it
+1. Go to the [latest release](https://github.com/HPinES-Tech/MEL-Software/releases/latest) and download it.
 
 ### Step 2 — Install Homebrew
 Open **Terminal** and run:
@@ -78,8 +77,7 @@ python3 MEL-Software.py
 ## Linux (GNOME / Mint / Ubuntu)
 
 ### Step 1 — Download MEL Software
-1. Go to the [latest release](https://github.com/HPinES-Tech/MEL-Software/releases/latest)
-2. Download `gui.zip` and extract it
+1. Go to the [latest release](https://github.com/HPinES-Tech/MEL-Software/releases/latest) and download it.
 
 ### Step 2 — Install Python and Tkinter
 ```bash
