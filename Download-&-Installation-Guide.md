@@ -6,7 +6,6 @@ This guide will walk you through installing and setting up MEL Software on your 
 - [Windows](#windows)
 - [macOS (Intel)](#macos-intel)
 - [Linux](#linux-gnome--mint--ubuntu)
-- [Troubleshooting](#troubleshooting)
 
 ---
 
