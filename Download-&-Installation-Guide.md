@@ -1,4 +1,4 @@
-This guide will walk you through installing and setting up MEL Software on your device. Follow the steps for your platform below. Note that these OSes are the only thing that we have tested on, and that there's two versions of this software CLI and GUI, CLI is not available for now.
+This guide will walk you through installing and setting up MEL Software on your device. Follow the steps for your platform below. Note that these OSes are the only thing that we have tested on, and that there's two versions of this software CLI and GUI, CLI is not available for now. If you don't wanna read all of this, make sure you have Visual C++ on Windows, python and tkinter on Linux and MacOS, and adb and scrcpy.
 
 ---
 
@@ -56,7 +56,7 @@ brew install android-platform-tools
 brew install scrcpy
 ```
 
-### Step 5 — Run MEL Software
+### Step 4 — Run MEL Software
 ```bash
 python3 MEL-Software.py
 ```
