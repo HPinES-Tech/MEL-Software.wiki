@@ -1,8 +1,11 @@
-This guide will walk you through installing and setting up MEL Software on your device. Follow the steps for your platform below. Note that these OSes are the only thing that we have tested on, and that there's two versions of this software CLI and GUI, CLI is not available for now. If you don't wanna read all of this, make sure you have Visual C++ on Windows, python and tkinter on Linux and MacOS, and adb and scrcpy.
+This guide will walk you through installing and setting up MEL Software on your device. Follow the steps for your platform below. Note that these OSes are the only thing that we have tested on, and that there's two versions of this software CLI and GUI, CLI is not available for now.
+If you don't wanna read all of this, make sure you have Visual C++ on Windows, python on MacOS 12.3 or higher, and adb and scrcpy.
+
+Please note that this installation guide is meant for v1.0.0-alpha.3!
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 - [Windows](#windows)
 - [macOS (Intel)](#macos-intel)
 - [Linux](#linux-gnome--mint--ubuntu)
@@ -10,90 +13,102 @@ This guide will walk you through installing and setting up MEL Software on your 
 ---
 
 ## Windows
+### Step 1: Download MEL-Software (obv part)
+1. Go to the [tags](https://github.com/HPinES-Tech/MEL-Software/tags) and click on the latest release that we uploaded.
+2. Scroll down and download the .ZIP file.
+3. Once it's done downloaded, extract it onto a folder.
 
-### Step 1 — Download MEL Software
-1. Download the [latest release](https://github.com/HPinES-Tech/MEL-Software/releases/latest) for MEL Software.
-2. Extract it anywhere, even in your Music folder.
-
-### Step 2 — Download ADB
+### Step 2: Download ADB
 1. Go to [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools)
 2. Click **Download SDK Platform-Tools for Windows** and extract the .ZIP file.
-3. Copy these files into a 'tools' folder anywhere, you can configure it later in the app.
+3. Copy these files into a 'tools' folder anywhere, you can configure it later in the software.
 
-### Step 3 — Download scrcpy
+### Step 3: Download scrcpy
 1. Go to the [latest scrcpy release](https://github.com/Genymobile/scrcpy/releases/latest)
 2. Download the latest version of scrcpy.
-3. Extract and copy **all files** into the same `tools` folder
+3. Extract and copy **all files** into the same 'tools' folder
 
-### Step 4 — Install Visual C++ Redistributable
-1. Search **"Visual C++ Redistributable"** on [microsoft.com](https://microsoft.com)
-2. Download and install both **x64** and **x86** versions
+### Step 4: Install Visual C++ Redistributable
+1. For all the versions, you can go to [Ninite](https://ninite.com) and download the necessary tools there.
+	- Select the apps you want and download them, Ninite will do it for you in the moments of matter.
 
-### Step 5 — Run MEL Software
-1. Double-click `MEL-Software.exe`
-2. On first launch it will ask for your **tools folder**
-3. Click **Browse** and select your `tools` folder
-4. Click **Set folder & Continue**
-5. Press **Refresh** — your phone should appear when it's plugged in.
-6. Click **Launch**
+### Step 5: Run MEL Software
+1. Now, go to the MEL Software folder that you have extracted
+2. Launch 'MEL-Software.exe'. And then on the first launch, it will ask for your 'tools' folder
+3. Click **browse** and select your 'tools' folder and then click **set folder & continue**
+. Press **refresh**, your phone's serial number should appear when it's plugged in, and then click **launch** whenever you're ready to play.
 
 ---
 
 ## macOS (Intel)
-
-### Step 1 — Download MEL Software
-1. Go to the [latest release](https://github.com/HPinES-Tech/MEL-Software/releases/latest) and download it.
-
-### Step 2 — Install Homebrew
-Open **Terminal** and run:
+### Step 1: Download Homebrew
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-### Step 3 — Install ADB and scrcpy
+### Step 2: Download ADB and scrcpy
 ```bash
 brew install android-platform-tools
 brew install scrcpy
 ```
 
-### Step 4 — Run MEL Software
+### Step 3: Install MEL-Software via Homebrew (coming soon)
 ```bash
-python3 MEL-Software.py
+brew install ███████████
 ```
-> MEL Software will detect adb and scrcpy automatically.
 
 ---
 
-## Linux (GNOME / Mint / Ubuntu)
-
-### Step 1 — Download MEL Software
-1. Go to the [latest release](https://github.com/HPinES-Tech/MEL-Software/releases/latest) and download it.
-
-### Step 2 — Install Python and Tkinter
+## Linux (four of the most used enviroment)
+### Step 1: Update your repos!
 ```bash
-sudo apt install python3 python3-tk -y
+# Update for GNOME/Cinnamon/XFCE
+sudo apt update && sudo apt upgrade -y
+
+# For Fedora
+sudo dnf upgrade --refresh
+
+# For KDE Plasma (SteamOS/Arch/Manjaro):
+sudo pacman -Syu
+
+# ...and also openSUSE:
+sudo zypper refresh && sudo zypper update
 ```
 
-### Step 3 — Install flatpak
+### Step 2: Download adb and scrcpy
 ```bash
-sudo apt install flatpak -y
-sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+# For GNOME/Cinnamon/XFCE
+sudo apt install adb scrcpy -y
+
+# For Fedora 
+sudo dnf install android-tools scrcpy
+
+# For Arch Linux/Manjaro
+sudo pacman -S android-tools scrcpy
 ```
 
-### Step 4 - Install adb & scrcpy
-- For scrcpy, we can either download the GUI version of scrcpy with flatpak or the tradiational scrcpy from apt (outdated)
+### Step 3: Download flatpak and the hub (pause)
 ```bash
-sudo flatpak install flathub in.srev.guiscrcpy
-```
-- And for adb, we just need to install it from [here!](https://developer.android.com/tools/releases/platform-tools)
-- There will be alternatives that will be supported in the future.
+# For GNOME/Cinnamon/XFCE
+sudo apt install flatpak
 
-### Step 5 — Run the installer for MEL Software
-```bash
-bash '/home/youruser/somehwere/MEL-Software/'
+# For Fedora
+sudo dnf install flatpak
+
+# Arch Linux/Manjaro
+sudo pacman -S flatpak
+
+# openSUSE
+sudo zypper install flatpak
+
+# then add the repo for flathub.
+flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 ```
-> MEL Software will automatically detect missing tools and offer to install ADB and scrcpy via flatpak on first launch.
-> You can look up MEL Software on your computer and it'll be there as a application now.
+
+### Step 4: Download MEL-Software via flatpak (coming soon)
+```bash
+flatpak install flathub █████████████████████████████
+```
 
 > [!NOTE]
 > If you run into an issue not listed here, please [open an issue](https://github.com/HPinES-Tech/MEL-Software/issues) on GitHub.
