@@ -111,4 +111,4 @@ flatpak install flathub ██████████████████�
 ```
 
 > [!NOTE]
-> If you run into an issue not listed here, please [open an issue](https://github.com/HPinES-Tech/MEL-Software/issues) on GitHub.
+> If you run into an issue during the downloads, please [open an issue](https://github.com/HPinES-Tech/MEL-Software/issues) on our GitHub page for help.
